@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Screener | Smart Hiring</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Automated AI Resume Screening Agent for efficient hiring.">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 id="app-title">AI Resume <span class="gradient-text">Screener</span></h1>
+            <p class="subtitle">Shortlist the best talent with precision and speed.</p>
+        </header>
+
+        <section class="screening-panel glass">
+            <div class="upload-area" id="drop-zone">
+                <div class="upload-icon">📄</div>
+                <p>Drag & drop resume PDF or <span class="browse">browse</span></p>
+                <input type="file" id="file-input" accept=".pdf" hidden>
+                <p class="file-name" id="file-name"></p>
+            </div>
+
+            <button id="screen-btn" class="primary-btn">Match Against All Roles</button>
+        </section>
+
+        <section id="result-container" class="result-container hidden">
+            <h2 class="results-title">Top Matching Roles</h2>
+            <div id="roles-list" class="roles-list">
+                <!-- Role cards will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <div id="loader" class="loader-overlay hidden">
+            <div class="loader"></div>
+            <p>Analyzing with AI Agent...</p>
+        </div>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
