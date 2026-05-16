@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Jobs | AI Resume Screener</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar glass">
+        <div class="nav-brand">AI Resume Screener</div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Screen Resumes</a>
+            <a href="/jobs" class="nav-link active">Manage Jobs</a>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 2rem;">
+        <header>
+            <h1 id="app-title">Manage <span class="gradient-text">Jobs</span></h1>
+            <p class="subtitle">Define the exact requirements for the AI to screen against.</p>
+        </header>
+
+        <section class="jobs-panel glass">
+            <div class="input-group">
+                <input type="text" id="job-title-input" placeholder="e.g. APM Fresher" class="job-input" />
+                <textarea id="job-desc-input" placeholder="Paste the detailed job description here..." class="job-input"></textarea>
+                <button id="add-job-btn" class="primary-btn" style="padding: 0.8rem; font-size: 1rem;">Add Job Description</button>
+                <p id="job-msg" class="feedback-msg"></p>
+            </div>
+
+            <div style="margin-top: 1.5rem;">
+                <h3 style="font-size: 1.1rem; color: var(--text-dim); margin-bottom: 0.5rem;">Active Jobs for Screening</h3>
+                <ul id="active-jobs-list" class="active-jobs-list">
+                    <!-- Active jobs will be listed here -->
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/jobs.js"></script>
+</body>
+</html>

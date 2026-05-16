@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Backend Developer",
+        "description": "We are looking for a Backend Developer with strong experience in server-side development, REST APIs, and databases. Required skills: Node.js or Go or Python, PostgreSQL or MongoDB, REST API design, authentication (JWT/OAuth), Docker, Git. Responsibilities: Design and build scalable APIs, manage databases, implement authentication, write clean and testable code, integrate third-party services. Minimum 1 year of experience preferred. B.Tech or equivalent degree in Computer Science or related field."
+    },
+    {
+        "title": "Full Stack Developer",
+        "description": "Seeking a Full Stack Developer with expertise in both frontend and backend technologies. Required skills: React.js, Node.js or Express, MongoDB or PostgreSQL, REST APIs, JavaScript, HTML, CSS, Git, JWT authentication. Responsibilities: Build end-to-end web applications, create responsive UIs, develop and maintain APIs, optimize application performance, integrate real-time features with Socket.IO or WebSockets. 1-3 years experience. B.Tech in CS or related field."
+    },
+    {
+        "title": "Frontend Developer",
+        "description": "Looking for a Frontend Developer skilled in building modern, responsive user interfaces. Required skills: React.js, JavaScript (ES6+), HTML5, CSS3, TailwindCSS or Bootstrap, REST API integration, Git, Redux or Context API. Responsibilities: Build interactive web UIs, integrate backend APIs, ensure cross-browser compatibility, optimize performance, collaborate with designers. Good understanding of UX principles. 1+ years experience."
+    },
+    {
+        "title": "Data Engineer",
+        "description": "We need a Data Engineer to build and maintain data pipelines. Required skills: Python, SQL, PostgreSQL or MySQL, Pandas, NumPy, Scikit-learn, ETL pipelines, data visualization (Matplotlib or Tableau), BigQuery or Spark basics. Responsibilities: Design data pipelines, perform data cleaning and transformation, build analytical models, create dashboards, work with large datasets. Strong understanding of statistics. B.Tech in CS, Math, or Statistics preferred."
+    },
+    {
+        "title": "DevOps Engineer",
+        "description": "Seeking a DevOps Engineer to manage our CI/CD pipelines and cloud infrastructure. Required skills: Docker, Kubernetes, GitHub Actions or Jenkins, AWS or GCP or Azure, Linux, Bash scripting, Nginx, monitoring tools (Grafana, Prometheus). Responsibilities: Build and manage CI/CD pipelines, containerize applications, manage cloud deployments, monitor system health, ensure high availability. Experience with IaC tools like Terraform is a plus. 1+ years experience."
+    }
+]
