@@ -138,13 +138,13 @@ document.addEventListener('DOMContentLoaded', () => {
             const data = await response.json();
             const top = data.results && data.results[0];
             if (top) {
-                if (top.score >= 60) {
-                    const emailNote = top.email_sent
-                        ? ' · ✉ Shortlist email sent!'
-                        : '';
-                    showToast(`✅  Score: ${top.score}%  ·  Matched as ${top.role} — Shortlisted${emailNote}`, 'success');
+                if (top.score >= 80) {
+                    const emailNote = top.email_sent ? ' · ✉ Email sent to candidate!' : '';
+                    showToast(`✅ Score: ${top.score}% · ${top.role} — CV Shortlisting${emailNote}`, 'success');
+                } else if (top.score >= 60) {
+                    showToast(`📁 Score: ${top.score}% · ${top.role} — CV is Saved`, 'success');
                 } else {
-                    showToast(`❌  Best score: ${top.score}% (threshold is 60%) — Not shortlisted`, 'error');
+                    showToast(`❌ Best score: ${top.score}% (below 60%) — CV Rejected`, 'error');
                 }
             }
             fetchCandidates();
@@ -189,8 +189,8 @@ document.addEventListener('DOMContentLoaded', () => {
         return '';
     }
     function statusChip(s) {
-        if (s >= 80) return `<span class="status-chip status-g">✅ Interview</span>`;
-        if (s >= 60) return `<span class="status-chip status-y">👀 Review</span>`;
+        if (s >= 80) return `<span class="status-chip status-g">✅ CV Shortlisting</span>`;
+        if (s >= 60) return `<span class="status-chip status-y">📁 CV is Saved</span>`;
         return `<span class="status-chip status-r">❌ Reject</span>`;
     }
     function skillTags(skills) {

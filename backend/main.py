@@ -149,17 +149,20 @@ async def screen(file: UploadFile = File(...)):
                 if not updated:
                     candidates.append(candidate_info)
 
-                # ── AI Agent: generate & send shortlist email first ───────────
-                email_result = send_shortlist_email(
-                    candidate_name  = candidate_info["candidate_name"],
-                    candidate_email = candidate_info["email"],
-                    role            = candidate_info["role"],
-                    score           = candidate_info["score"],
-                    skills          = candidate_info.get("skills", []),
-                    experience      = str(candidate_info.get("experience_years", "")),
-                    college         = candidate_info.get("college", "")
-                )
-                candidate_info["email_sent"] = email_result.get("sent", False)
+                # ── AI Email Agent: only send if score >= 80 (CV Shortlisting) ──
+                if candidate_info["score"] >= 80:
+                    email_result = send_shortlist_email(
+                        candidate_name  = candidate_info["candidate_name"],
+                        candidate_email = candidate_info["email"],
+                        role            = candidate_info["role"],
+                        score           = candidate_info["score"],
+                        skills          = candidate_info.get("skills", []),
+                        experience      = str(candidate_info.get("experience_years", "")),
+                        college         = candidate_info.get("college", "")
+                    )
+                    candidate_info["email_sent"] = email_result.get("sent", False)
+                else:
+                    candidate_info["email_sent"] = False   # CV is Saved — no email
 
                 # ── Now save with email_sent status included ──────────────────
                 # Update the candidate in the list if it was updated

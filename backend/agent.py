@@ -381,9 +381,9 @@ def screen_resume_all_roles(resume_text, jobs_list=None):
 
         # ── Recommendation tier ───────────────────────────────────────────────
         if final_score >= 80:
-            recommendation = "Recommend Interview"
+            recommendation = "CV Shortlisting"
         elif final_score >= 60:
-            recommendation = "Manual Review"
+            recommendation = "CV is Saved"
         else:
             recommendation = "Reject"
 
